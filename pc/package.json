@@ -1,0 +1,26 @@
+{
+  "name": "crazy-chess-pc",
+  "version": "1.0.0",
+  "description": "Pawn with a shotgun - dark chessboard (PC)",
+  "author": "Crazy Chess",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.crazychess.pc",
+    "productName": "CrazyChess",
+    "files": ["main.js", "preload.js", "index.html", "package.json"],
+    "win": {
+      "target": ["portable"]
+    },
+    "portable": {
+      "artifactName": "CrazyChess-PC.exe"
+    }
+  }
+}
